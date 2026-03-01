@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kolkheti — Georgia's Ancient Wetland</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAV -->
+  <nav id="mainNav">
+    <div class="nav-logo">
+      Kolkheti
+      <span>National Park · Georgia</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#story">About</a></li>
+      <li><a href="#wildlife">Wildlife</a></li>
+      <li><a href="#experiences">Experiences</a></li>
+      <li><a href="#location">Location</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#story"    onclick="closeMobileMenu()">About</a></li>
+      <li><a href="#wildlife" onclick="closeMobileMenu()">Wildlife</a></li>
+      <li><a href="#experiences" onclick="closeMobileMenu()">Experiences</a></li>
+      <li><a href="#location" onclick="closeMobileMenu()">Location</a></li>
+      <li><a href="#visit"    onclick="closeMobileMenu()">Visit</a></li>
+    </ul>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       HERO — SCROLL-EXPAND
+  ═══════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+
+    <!-- Outer background: aerial photo -->
+    <div class="hero-outer-bg" id="heroOuterBg"></div>
+    <div class="hero-outer-vignette"></div>
+
+    <!-- Scroll-expand media container -->
+    <div class="hero-media-wrap" id="heroMediaWrap">
+      <div class="hero-media-inner">
+        <video
+          id="heroVideo"
+          src="materials/კოლხეთის ეროვნული პარკი _ Kolkheti National Park - Paata Vardanashvili (1080p, h264).mp4"
+          autoplay muted loop playsinline
+          preload="auto"
+          poster="materials/Kolkheti_National_Park,_Western_Georgia,_Sept._2017.jpg"
+        ></video>
+        <div class="hero-media-overlay" id="heroMediaOverlay"></div>
+      </div>
+    </div>
+
+    <!-- Title — splits apart on scroll -->
+    <div class="hero-title-wrap" id="heroTitleWrap">
+      <div class="hero-title-left"  id="heroTitleLeft">Where the</div>
+      <div class="hero-title-center">
+        <em>ancient</em>
+      </div>
+      <div class="hero-title-right" id="heroTitleRight">forest breathes</div>
+    </div>
+
+    <!-- Sub -->
+    <div class="hero-sub-wrap" id="heroSubWrap">
+      <p class="hero-sub">44,000 hectares · Western Georgia · Black Sea Coast</p>
+      <div class="hero-scroll-hint" id="heroScrollHint">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </div>
+
+    <!-- CTA — appears after expansion -->
+    <div class="hero-cta-wrap" id="heroCta">
+      <a href="#experiences" class="btn-primary">Explore the Park</a>
+      <a href="#story"       class="btn-ghost">Discover More</a>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       STATS BAR
+  ═══════════════════════════════════════════ -->
+  <div class="stats-bar">
+    <div class="stat-item reveal">
+      <span class="stat-number">44K</span>
+      <span class="stat-label">Hectares Protected</span>
+    </div>
+    <div class="stat-item reveal reveal-d1">
+      <span class="stat-number">100+</span>
+      <span class="stat-label">Migratory Bird Species</span>
+    </div>
+    <div class="stat-item reveal reveal-d2">
+      <span class="stat-number">1997</span>
+      <span class="stat-label">Ramsar Convention</span>
+    </div>
+    <div class="stat-item reveal reveal-d3">
+      <span class="stat-number">5</span>
+      <span class="stat-label">Administrative Districts</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       STORY
+  ═══════════════════════════════════════════ -->
+  <section class="story" id="story">
+    <div class="story-text">
+      <span class="section-tag reveal">The Story</span>
+      <h2 class="section-title reveal reveal-d1">Georgia's<br><em>living</em><br>Amazon</h2>
+      <p class="reveal reveal-d2">
+        Kolkheti National Park was established in 1999 on the eastern shore of the Black Sea, protecting a rare mosaic of ancient Colchic forests, vast marshlands, river valleys and the Paliastomi Lake basin.
+      </p>
+      <p class="reveal reveal-d3">
+        Under the Ramsar Convention since 1997, the park safeguards critical habitats for hundreds of migratory, aquatic and forest-dwelling species. It spans Samegrelo and Guria — two of Georgia's most storied historic regions.
+      </p>
+      <div class="story-badges reveal reveal-d4">
+        <span class="badge">Ramsar Convention</span>
+        <span class="badge">IUCN Category II</span>
+        <span class="badge">UNESCO Candidate</span>
+      </div>
+    </div>
+    <div class="story-visual">
+      <div class="story-img" style="background-image:url('materials/Kolkheti_National_Park,_Western_Georgia,_Sept._2017.jpg')"></div>
+      <div class="story-img-gradient"></div>
+      <span class="story-caption">Aerial · Kolkheti Wetlands, Western Georgia</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       QUOTE
+  ═══════════════════════════════════════════ -->
+  <div class="quote-section">
+    <div class="quote-bg" style="background-image:url('materials/155255319290კოლხეთი2.jpg')"></div>
+    <div class="quote-content reveal">
+      <span class="quote-mark">"</span>
+      <p class="quote-text">A place where time has forgotten to move — where ancient reed beds breathe with a thousand wings.</p>
+      <span class="quote-source">Kolkheti · The Wetland at the Edge of the Ancient World</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       WILDLIFE
+  ═══════════════════════════════════════════ -->
+  <section class="wildlife" id="wildlife">
+    <div class="wildlife-header">
+      <span class="section-tag reveal">Wildlife</span>
+      <h2 class="section-title reveal reveal-d1">Inhabitants of<br>the Wetland</h2>
+      <p class="reveal reveal-d2">High biodiversity with endemic, relict and migratory species<br>coexisting in one extraordinary ecosystem</p>
+    </div>
+    <div class="wildlife-grid">
+
+      <div class="wcard wcard-wide">
+        <div class="wcard-img" style="background-image:url('https://images.unsplash.com/photo-1444464666168-49d633b86797?w=900&q=80')"></div>
+        <div class="wcard-info">
+          <span class="wcard-name">Grey Heron</span>
+          <span class="wcard-latin">Ardea cinerea</span>
+          <p class="wcard-desc">Iconic waterbird nesting in colonies along the reed-lined shores of Paliastomi Lake.</p>
+        </div>
+      </div>
+
+      <div class="wcard">
+        <div class="wcard-img" style="background-image:url('https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?w=600&q=80')"></div>
+        <div class="wcard-info">
+          <span class="wcard-name">Eurasian Otter</span>
+          <span class="wcard-latin">Lutra lutra</span>
+          <p class="wcard-desc">Rivers and wetlands provide ideal habitat for this elusive, semi-aquatic mammal.</p>
+        </div>
+      </div>
+
+      <div class="wcard">
+        <div class="wcard-img" style="background-image:url('https://images.unsplash.com/photo-1425082661705-1834bfd09dca?w=600&q=80')"></div>
+        <div class="wcard-info">
+          <span class="wcard-name">Eurasian Lynx</span>
+          <span class="wcard-latin">Lynx lynx</span>
+          <p class="wcard-desc">Rare and reclusive, roaming the dense Colchic forest corridors within the park.</p>
+        </div>
+      </div>
+
+      <div class="wcard wcard-wide">
+        <div class="wcard-img" style="background-image:url('https://images.unsplash.com/photo-1452570053594-1b985d6ea890?w=900&q=80')"></div>
+        <div class="wcard-info">
+          <span class="wcard-name">White Stork</span>
+          <span class="wcard-latin">Ciconia ciconia</span>
+          <p class="wcard-desc">Thousands pass through Kolkheti on their migration route, resting in the wetlands.</p>
+        </div>
+      </div>
+
+      <div class="wcard">
+        <div class="wcard-img" style="background-image:url('https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=600&q=80')"></div>
+        <div class="wcard-info">
+          <span class="wcard-name">Common Kingfisher</span>
+          <span class="wcard-latin">Alcedo atthis</span>
+          <p class="wcard-desc">A flash of iridescent blue along the riverbanks — symbol of Kolkheti's clean waterways.</p>
+        </div>
+      </div>
+
+      <div class="wcard">
+        <div class="wcard-img" style="background-image:url('https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=600&q=80')"></div>
+        <div class="wcard-info">
+          <span class="wcard-name">Red Fox</span>
+          <span class="wcard-latin">Vulpes vulpes</span>
+          <p class="wcard-desc">Adaptable and widespread across the park's forest edges and wetland margins.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       EXPERIENCES
+  ═══════════════════════════════════════════ -->
+  <section class="experiences" id="experiences">
+    <div class="exp-header">
+      <div>
+        <span class="section-tag reveal">Experiences</span>
+        <h2 class="section-title reveal reveal-d1">Discover<br>Kolkheti</h2>
+      </div>
+      <p class="reveal reveal-d2">From silent kayaking through ancient reeds to watching a thousand birds take flight at dawn.</p>
+    </div>
+    <div class="exp-grid">
+
+      <div class="exp-card">
+        <div class="exp-bg" style="background-image:url('materials/155255319290კოლხეთი2.jpg')"></div>
+        <div class="exp-overlay"></div>
+        <span class="exp-num">01</span>
+        <div class="exp-content">
+          <span class="exp-icon">🛶</span>
+          <h3 class="exp-title">Kayaking &amp; Boat Tours</h3>
+          <p class="exp-desc">Navigate the calm waters of Paliastomi Lake and the Fichori River valley by kayak, pontoon or motor boat.</p>
+          <a href="#visit" class="exp-link">Book a Tour</a>
+        </div>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-bg" style="background-image:url('https://images.unsplash.com/photo-1444464666168-49d633b86797?w=800&q=80')"></div>
+        <div class="exp-overlay"></div>
+        <span class="exp-num">02</span>
+        <div class="exp-content">
+          <span class="exp-icon">🔭</span>
+          <h3 class="exp-title">Birdwatching</h3>
+          <p class="exp-desc">Over 100 migratory species pass through Kolkheti each year. Dedicated observation towers are positioned at key flyways.</p>
+          <a href="#visit" class="exp-link">Plan Your Visit</a>
+        </div>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-bg" style="background-image:url('materials/Kolkheti_National_Park,_Western_Georgia,_Sept._2017.jpg')"></div>
+        <div class="exp-overlay"></div>
+        <span class="exp-num">03</span>
+        <div class="exp-content">
+          <span class="exp-icon">🌿</span>
+          <h3 class="exp-title">Eco Forest Walks</h3>
+          <p class="exp-desc">Guided educational tours through the ancient Colchic forest and unique bog ecosystems.</p>
+          <a href="#visit" class="exp-link">Explore Trails</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       LOCATION — MAP PIN
+  ═══════════════════════════════════════════ -->
+  <section class="location-section" id="location">
+    <div class="location-inner">
+
+      <!-- Left: text -->
+      <div class="loc-text">
+        <span class="section-tag reveal">Find Us</span>
+        <h2 class="section-title reveal reveal-d1">Paliastomi<br>Lake</h2>
+        <p class="reveal reveal-d2">
+          The heart of Kolkheti National Park — a vast coastal lake on the Black Sea shore, surrounded by ancient wetlands and Colchic forests. Near the city of Poti, Western Georgia.
+        </p>
+        <div class="loc-coords reveal reveal-d3">
+          <div class="coord">
+            <span class="coord-label">Latitude</span>
+            <span class="coord-value">42.1139° N</span>
+          </div>
+          <div class="coord">
+            <span class="coord-label">Longitude</span>
+            <span class="coord-value">41.6642° E</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: map card with pin -->
+      <div class="loc-map-wrap reveal reveal-d2">
+
+        <!-- Photo left side (kayak) -->
+        <div class="loc-photo">
+          <img src="materials/155255319290კოლხეთი2.jpg" alt="Kayaking in Kolkheti" />
+          <div class="loc-photo-caption">Kolkheti · River Fichori</div>
+        </div>
+
+        <!-- Map right side -->
+        <div class="loc-map">
+          <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=41.45%2C42.00%2C41.90%2C42.25&layer=mapnik&marker=42.1139%2C41.6642"
+            title="Kolkheti National Park"
+            loading="lazy"
+            scrolling="no"
+          ></iframe>
+
+          <!-- Park boundary SVG — approximate Kolkheti outline -->
+          <svg class="map-boundary-svg" viewBox="0 0 100 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="redglow" x="-30%" y="-30%" width="160%" height="160%">
+                <feGaussianBlur stdDeviation="1.5" result="blur"/>
+                <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
+            <!-- Main boundary — red dashed -->
+            <polygon
+              points="18,26 30,16 50,12 68,18 80,30 82,50 76,66 63,78 44,82 26,76 14,60 12,40"
+              fill="rgba(200,50,30,0.06)"
+              stroke="rgba(220,60,40,0.75)"
+              stroke-width="1.4"
+              stroke-dasharray="4.5 2.5"
+              filter="url(#redglow)"
+            />
+            <!-- Inner soft gold fill hint -->
+            <polygon
+              points="22,30 33,21 50,17 66,23 77,35 79,50 73,64 61,74 44,78 28,72 17,57 15,41"
+              fill="rgba(200,162,62,0.05)"
+              stroke="rgba(200,162,62,0.25)"
+              stroke-width="0.7"
+              stroke-dasharray="3 3"
+            />
+          </svg>
+
+          <!-- Custom pin overlay -->
+          <div class="map-pin-wrap">
+            <div class="map-pin">
+              <div class="pin-ripple"></div>
+              <div class="pin-label">Kolkheti National Park</div>
+              <div class="pin-body">
+                <div class="pin-photo">
+                  <img src="materials/155255319290კოლხეთი2.jpg" alt="Kayak" />
+                </div>
+              </div>
+              <div class="pin-stem"></div>
+              <div class="pin-dot"></div>
+            </div>
+          </div>
+          <div class="loc-map-border"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       VISIT HOURS
+  ═══════════════════════════════════════════ -->
+  <section class="hours-section" id="visit">
+    <div class="hours-inner">
+      <span class="section-tag reveal">Opening Hours</span>
+      <h2 class="section-title reveal reveal-d1">Plan Your Visit</h2>
+      <p class="hours-sub reveal reveal-d2">The park welcomes visitors year-round.<br>Each season reveals a different face of Kolkheti.</p>
+
+      <div class="seasons-grid">
+        <div class="season-card reveal">
+          <span class="season-icon">🌸</span>
+          <span class="season-name">Spring</span>
+          <div class="hours-rows">
+            <div class="hours-row"><span>Mon – Fri</span><span>10:00 – 18:00</span></div>
+            <div class="hours-row"><span>Sat – Sun</span><span>10:00 – 17:00</span></div>
+          </div>
+        </div>
+        <div class="season-card reveal reveal-d1">
+          <span class="season-icon">☀️</span>
+          <span class="season-name">Summer</span>
+          <div class="hours-rows">
+            <div class="hours-row"><span>Mon – Fri</span><span>10:00 – 18:00</span></div>
+            <div class="hours-row"><span>Sat – Sun</span><span>10:00 – 17:00</span></div>
+          </div>
+        </div>
+        <div class="season-card reveal reveal-d2">
+          <span class="season-icon">🍂</span>
+          <span class="season-name">Autumn</span>
+          <div class="hours-rows">
+            <div class="hours-row"><span>Mon – Fri</span><span>10:00 – 18:00</span></div>
+            <div class="hours-row"><span>Sat – Sun</span><span>10:00 – 17:00</span></div>
+          </div>
+        </div>
+        <div class="season-card reveal reveal-d3">
+          <span class="season-icon">❄️</span>
+          <span class="season-name">Winter</span>
+          <div class="hours-rows">
+            <div class="hours-row"><span>Mon – Fri</span><span>10:00 – 18:00</span></div>
+            <div class="hours-row"><span>Sat – Sun</span><span>10:00 – 17:00</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="visit-note reveal">
+        <span>📍</span>
+        <span>Open year-round. Boat, kayak and eco-tours available. Advance booking recommended for guided tours.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">Kolkheti <span>National Park · Georgia</span></div>
+        <p>One of Georgia's most extraordinary natural sanctuaries — where wetland, forest and sea converge in ancient harmony.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#story">About the Park</a></li>
+          <li><a href="#wildlife">Wildlife</a></li>
+          <li><a href="#experiences">Experiences</a></li>
+          <li><a href="#location">Location</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Activities</h4>
+        <ul>
+          <li><a href="#experiences">Kayaking</a></li>
+          <li><a href="#experiences">Birdwatching</a></li>
+          <li><a href="#experiences">Boat Tours</a></li>
+          <li><a href="#experiences">Eco Walks</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="#">Poti, Western Georgia</a></li>
+          <li><a href="#">nationalparks.ge</a></li>
+          <li><a href="#">info@kolkheti.ge</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Kolkheti National Park. All rights reserved.</p>
+      <a href="#">Portfolio Project</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
